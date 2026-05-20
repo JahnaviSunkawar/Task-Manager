@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>TaskFlow</h2>
+
+        <ul>
+
+            <li>All Tasks</li>
+
+            <li>Important</li>
+
+            <li>Completed</li>
+
+            <li>Deadlines</li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <h1>My Tasks</h1>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Task title"
+        >
+
+        <input
+            type="date"
+            id="deadline"
+        >
+
+        <select id="category">
+
+            <option>Study</option>
+
+            <option>Work</option>
+
+            <option>Personal</option>
+
+        </select>
+
+        <label>
+
+            Important
+
+            <input
+                type="checkbox"
+                id="important"
+            >
+
+        </label>
+
+        <button onclick="addTask()">
+
+            Add Task
+
+        </button>
+
+        <h2>All Tasks</h2>
+
+        <ul id="taskList"></ul>
+
+        <h2>Important Tasks ⭐</h2>
+
+        <ul id="importantList"></ul>
+
+        <h2>Completed Tasks ✅</h2>
+
+        <ul id="completedList"></ul>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+
+</body>
+
+</html>
